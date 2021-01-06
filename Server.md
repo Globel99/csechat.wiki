@@ -14,3 +14,5 @@ username - string
 * `user list updated`<br>
 userList - array
 
+* `user disconnected`<br>
+username - string
