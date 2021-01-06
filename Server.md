@@ -5,6 +5,8 @@ username - string
 * `send message`<br>
 message - obj
 
+* `disconnect`<br>
+
 ## IO Emitters
 * `user connected`<br>
 username - string
