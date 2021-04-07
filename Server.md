@@ -1,18 +1,2 @@
-## Socket Listeners
-* `add user`<br>
-username - string
-
-* `send message`<br>
-message - obj
-
-* `disconnect`<br>
-
-## IO Emitters
-* `user connected`<br>
-username - string
-
-* `user list updated`<br>
-userList - array
-
-* `user disconnected`<br>
-username - string
+MongoDB Schema Design Best Practices
+https://www.youtube.com/watch?v=leNCfU5SYR8
